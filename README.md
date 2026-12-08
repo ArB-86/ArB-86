@@ -12,6 +12,7 @@
     <a href="#selected-public-projects">Projects</a> ·
     <a href="#experience">Experience</a> ·
     <a href="#toolkit">Toolkit</a> ·
+    <a href="#education--credentials">Credentials</a> ·
     <a href="#interests">Interests</a> ·
     <a href="#current-focus">Current focus</a> ·
     <a href="https://www.linkedin.com/in/arya-b-5459b63b5/">LinkedIn</a>
@@ -93,6 +94,60 @@ Worked on a document-AI pipeline that converts educational mathematics PDFs into
 | [Nexa](https://github.com/ArB-86/nexaengine) | AI research and answer engine with web citations, document uploads and multiple model providers. |
 | [Intelligent PDF Assistant](https://github.com/ArB-86/pdf-assistant) | Retrieval-augmented PDF question answering with source-file and page references. |
 | [Book Catalogue Scraper](https://github.com/ArB-86/python-book-catalogue-scraper) | Python and BeautifulSoup scraper with pagination, CSV/JSON export and offline parser tests. |
+
+## Research spotlight — CyberSentinel
+
+```mermaid
+flowchart LR
+  A[Network flows] --> B[Preprocessing]
+  B --> C[Anomaly detection]
+  C --> D[Event correlation]
+  D --> E[Incident graph]
+  E --> F[Risk scoring]
+  F --> G[AI investigation]
+```
+
+Three-seed pilot on CICIDS2017 (mean ± sample standard deviation):
+
+| Model | Average precision | F1 | ROC-AUC |
+|---|---:|---:|---:|
+| Isolation Forest | 0.6794 ± 0.0112 | 0.6743 ± 0.0348 | 0.8900 ± 0.0010 |
+| LOF | 0.5647 ± 0.0118 | 0.5315 ± 0.0709 | **0.8984 ± 0.0028** |
+| RBF One-Class SVM | **0.7670 ± 0.0108** | **0.7424 ± 0.0038** | 0.8389 ± 0.0096 |
+
+Isolation Forest remains the current application detector. These are bounded pilot results, not a production-performance guarantee. See the [full experimental results](https://github.com/ArB-86/CyberSentinel-ML-Research/blob/main/research/EXPERIMENT_RESULTS.md).
+
+## Internship engineering workflow
+
+```mermaid
+flowchart LR
+  A[PDF rendering] --> B[Layout detection]
+  B --> C[Region OCR]
+  C --> D[Reading order and parsing]
+  D --> E[Source-grounded repair]
+  E --> F[Validation and JSON export]
+```
+
+**158 PDFs · 2,948 extracted records · 2,945 unique records · 2,936 entered AI repair.** These are processing counts, not accuracy or repair-success rates.
+
+[View HPC internship certificate](https://drive.google.com/file/d/159v4W5vnnqhRXRUnvDj0aJUevXtyOmET/view?usp=drive_link)
+
+## Education & credentials
+
+**B.Tech Computer Science & Engineering**, Jaypee Institute of Information Technology, Noida (2023–2027) · CGPA 7.49/10.
+
+| NPTEL course (2026) | Score |
+|---|---:|
+| Generative AI for Computer Vision | 93/100 |
+| HR Analytics | 85/100 |
+| Fundamentals of Generative AI and Large Language Models: Theory and Practice | 82/100 |
+| Deep Learning for Natural Language Processing | 72/100 |
+
+All four courses: PASS, as reported in the resume.
+
+**Certificate library:** [Document 1](https://drive.google.com/file/d/1z6ecwh4AdH7_gg7IEHz9EaOS4mPbr9dA/view?usp=drive_link) · [Document 2](https://drive.google.com/file/d/1hTo1lneUBALXxRf3HZCyABZIDVSNyCfX/view?usp=drive_link) · [Document 3](https://drive.google.com/file/d/1LfnTNgtXn5GahiR8RNYcTGMnwCgjigv3/view?usp=drive_link) · [Document 4](https://drive.google.com/file/d/144ugJnZ9UjVSFbBQefl8ud7dSOtckEl3/view?usp=drive_link). Individual course-to-file mapping is not confirmed.
+
+100+ programming problems solved across DSA, OOP and Python tracks on GeeksforGeeks.
 
 ## Connect
 
