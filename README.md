@@ -3,7 +3,7 @@
 
   **Computer Science undergraduate · Jaypee Institute of Information Technology, Noida**
 
-  [**Engineering portfolio**](https://arb-86.github.io/ArB-86/) &nbsp; · &nbsp; [**Technical writing**](https://arb-86.github.io/ArB-86/writing/) &nbsp; · &nbsp; [**LinkedIn**](https://www.linkedin.com/in/arya-b-5459b63b5/)
+  [**LinkedIn**](https://www.linkedin.com/in/arya-b-5459b63b5/)
 
   [Projects](#selected-work) · [Research](#research-spotlight) · [Experience](#experience) · [Toolkit](#technical-toolkit) · [Education](#education--credentials)
 </div>
@@ -31,17 +31,15 @@ I work on AI systems that turn unstructured information into useful, verifiable 
 
 ## Technical writing
 
-Technical walkthroughs that connect implementation details, practical examples and engineering trade-offs. The writing portfolio includes code, diagrams and references to the underlying projects.
+Technical walkthroughs that connect implementation details, practical examples and engineering trade-offs. The articles include code, diagrams and references to the underlying projects.
 
 | Read | Topic |
 | :--- | :--- |
-| [Why a PDF assistant needs more than a good language model](https://arb-86.github.io/ArB-86/writing/#article-rag) | RAG and semantic retrieval |
-| [Three anomaly detectors, three different answers](https://arb-86.github.io/ArB-86/writing/#article-anomaly) | ML evaluation |
-| [Turning maths PDFs into question records](https://arb-86.github.io/ArB-86/writing/#article-pdf) | OCR and document intelligence |
-| [When the same network flow appears in training and testing](https://arb-86.github.io/ArB-86/writing/#article-leakage) | Data leakage |
-| [A web scraper should be testable without the web](https://arb-86.github.io/ArB-86/writing/#article-captions) | Python and testing |
-
-[**Explore the writing portfolio →**](https://arb-86.github.io/ArB-86/writing/)
+| Why a PDF assistant needs more than a good language model | RAG and semantic retrieval |
+| Three anomaly detectors, three different answers | ML evaluation |
+| Turning maths PDFs into question records | OCR and document intelligence |
+| When the same network flow appears in training and testing | Data leakage |
+| A web scraper should be testable without the web | Python and testing |
 
 ## Research spotlight
 
@@ -94,8 +92,6 @@ flowchart LR
 
 These are processing counts, not OCR accuracy or repair-success rates. The workflow uses PyMuPDF, DocLayout-YOLO, RapidOCR, Qwen3-32B, vLLM and CUDA, with JSON/JSONL export.
 
-[View internship certificate ↗](https://drive.google.com/file/d/159v4W5vnnqhRXRUnvDj0aJUevXtyOmET/view?usp=drive_link)
-
 ## Technical toolkit
 
 | Area | Tools and technologies |
@@ -112,7 +108,7 @@ These are processing counts, not OCR accuracy or repair-success rates. The workf
 Jaypee Institute of Information Technology, Noida · 2023–2027 · CGPA 7.49/10
 
 <details>
-<summary><strong>NPTEL courses and certificate library</strong></summary>
+<summary><strong>NPTEL courses</strong></summary>
 
 | Course (2026) | Score |
 | :--- | ---: |
@@ -120,12 +116,6 @@ Jaypee Institute of Information Technology, Noida · 2023–2027 · CGPA 7.49/10
 | HR Analytics | 85/100 |
 | Fundamentals of Generative AI and Large Language Models: Theory and Practice | 82/100 |
 | Deep Learning for Natural Language Processing | 72/100 |
-
-All four courses passed, as reported in the resume.
-
-[Certificate 1](https://drive.google.com/file/d/1z6ecwh4AdH7_gg7IEHz9EaOS4mPbr9dA/view?usp=drive_link) · [Certificate 2](https://drive.google.com/file/d/1hTo1lneUBALXxRf3HZCyABZIDVSNyCfX/view?usp=drive_link) · [Certificate 3](https://drive.google.com/file/d/1LfnTNgtXn5GahiR8RNYcTGMnwCgjiv3/view?usp=drive_link) · [Certificate 4](https://drive.google.com/file/d/144ugJnZ9UjVSFbBQefl8ud7dSOtckEl3/view?usp=drive_link)
-
-Individual certificate-to-course mapping is not confirmed.
 
 </details>
 
@@ -141,6 +131,6 @@ Building practical retrieval systems, exploring privacy-preserving ML, and impro
 
 **Build carefully. Measure honestly. Explain clearly.**
 
-[Portfolio](https://arb-86.github.io/ArB-86/) · [Writing](https://arb-86.github.io/ArB-86/writing/) · [GitHub repositories](https://github.com/ArB-86?tab=repositories) · [LinkedIn](https://www.linkedin.com/in/arya-b-5459b63b5/)
+[GitHub repositories](https://github.com/ArB-86?tab=repositories) · [LinkedIn](https://www.linkedin.com/in/arya-b-5459b63b5/)
 
 </div>
