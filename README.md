@@ -90,28 +90,13 @@ Technical walkthroughs that connect implementation details, practical examples a
 
 ## Education & credentials
 
-<img src="assets/profile-education.svg" alt="B.Tech Computer Science and Engineering, JIIT Noida, 2023–2027. CGPA 7.49/10. 100+ programming problems solved on GeeksforGeeks." width="100%" />
+**B.Tech · Computer Science & Engineering**  
+Jaypee Institute of Information Technology (JIIT), Noida  
+2023–2027 · **CGPA: 7.49/10**
 
-### NPTEL coursework
+<img src="assets/profile-coursework.svg" alt="NPTEL coursework (2026): Generative AI for Computer Vision 93/100; HR Analytics 85/100; Fundamentals of Generative AI and Large Language Models: Theory and Practice 82/100; Deep Learning for Natural Language Processing 72/100." width="100%" />
 
-<img src="assets/profile-coursework.svg" alt="NPTEL scores: Generative AI for Computer Vision 93/100; HR Analytics 85/100; Fundamentals of Generative AI and Large Language Models: Theory and Practice 82/100; Deep Learning for Natural Language Processing 72/100." width="100%" />
-
-<details>
-<summary>Academic details</summary>
-
-**B.Tech, Computer Science & Engineering**  
-Jaypee Institute of Information Technology, Noida · 2023–2027 · CGPA 7.49/10
-
-| Course (2026) | Score |
-| :--- | ---: |
-| Generative AI for Computer Vision | 93/100 |
-| HR Analytics | 85/100 |
-| Fundamentals of Generative AI and Large Language Models: Theory and Practice | 82/100 |
-| Deep Learning for Natural Language Processing | 72/100 |
-
-100+ programming problems solved across DSA, OOP and Python tracks on GeeksforGeeks.
-
-</details>
+**Programming practice:** 100+ problems solved on GeeksforGeeks across DSA, OOP and Python.
 
 ## Current focus
 
