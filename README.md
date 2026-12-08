@@ -1,35 +1,69 @@
 <div align="center">
-  <img src="assets/profile-banner.svg" alt="Arya Bhawsar — Applied AI, document intelligence and technical writing" width="100%" />
+<img src="assets/profile-hero.svg" alt="Arya Bhawsar — Applied AI, machine learning and document intelligence" width="100%" />
 
-  **Computer Science undergraduate · Jaypee Institute of Information Technology, Noida**
+**Computer Science undergraduate · Jaypee Institute of Information Technology, Noida**
 
-  [**LinkedIn**](https://www.linkedin.com/in/arya-b-5459b63b5/)
+[Projects](#selected-work) · [Research](#research-spotlight) · [Experience](#experience) · [Skills](#technical-toolkit) · [LinkedIn](https://www.linkedin.com/in/arya-b-5459b63b5/)
 
-  [Projects](#selected-work) · [Research](#research-spotlight) · [Experience](#experience) · [Toolkit](#technical-toolkit) · [Education](#education--credentials)
 </div>
 
----
+I work on practical AI systems: preparing data, building retrieval workflows, evaluating machine learning models and turning unstructured inputs into useful outputs.
 
-I work on AI systems that turn unstructured information into useful, verifiable outputs. My interests include document intelligence, machine learning evaluation, retrieval systems and software engineering. I like to understand how a system works, test where it fails and explain the reasoning behind it.
-
-<table>
-<tr>
-<td align="center" width="33%"><h3>158</h3>PDFs processed<br/><sub>HPC internship</sub></td>
-<td align="center" width="33%"><h3>2,948</h3>Question records extracted<br/><sub>Document AI pipeline</sub></td>
-<td align="center" width="33%"><h3>3</h3>Unsupervised models compared<br/><sub>Three-seed research pilot</sub></td>
-</tr>
-</table>
+<img src="assets/profile-stats.svg" alt="158 PDFs processed, 2,948 question records extracted, three unsupervised detectors compared" width="100%" />
 
 ## Selected work
 
-| Project | Engineering focus |
-| :--- | :--- |
-| **[CyberSentinel](https://github.com/ArB-86/CyberSentinel-ML-Research)** | Network-flow anomaly detection, incident graphs, risk assessment and evidence-backed investigation. |
-| **[Intelligent PDF Assistant](https://github.com/ArB-86/pdf-assistant)** | Retrieval-augmented question answering, semantic search and document/page references. |
-| **[Nexa](https://github.com/ArB-86/nexaengine)** | AI research and answer engine with web citations, document uploads and multiple model providers. |
-| **[Book Catalogue Scraper](https://github.com/ArB-86/python-book-catalogue-scraper)** | Python scraping, pagination, CSV/JSON export and offline parser tests. |
+<div align="center">
 
-## Technical writing
+<a href="https://github.com/ArB-86/CyberSentinel-ML-Research"><img src="assets/profile-cyber.svg" width="49%" alt="CyberSentinel: Anomaly detection and incident investigation." /></a>
+<a href="https://github.com/ArB-86/pdf-assistant"><img src="assets/profile-pdf.svg" width="49%" alt="Intelligent PDF Assistant: Search documents and answer with source references." /></a>
+
+<a href="https://github.com/ArB-86/nexaengine"><img src="assets/profile-nexa.svg" width="49%" alt="Nexa: Research and answer engine with multiple model providers." /></a>
+<a href="https://github.com/ArB-86/python-book-catalogue-scraper"><img src="assets/profile-scraper.svg" width="49%" alt="Book Catalogue Scraper: Structured web data extraction with offline parser tests." /></a>
+
+</div>
+
+## Research spotlight
+
+<img src="assets/profile-research.svg" alt="CyberSentinel three-seed comparison of average precision, attack F1 and ROC-AUC, with standard deviation error bars" width="100%" />
+
+The system connects network-flow anomaly detection with incident correlation, graph construction, risk scoring and AI-assisted investigation. One-Class SVM leads on average precision and F1 in this bounded pilot; Isolation Forest remains the application detector. Larger samples and temporal evaluation are needed before replacing it.
+
+[Experimental protocol](https://github.com/ArB-86/CyberSentinel-ML-Research/blob/main/research/EXPERIMENT_PROTOCOL.md) · [Full results and limitations](https://github.com/ArB-86/CyberSentinel-ML-Research/blob/main/research/EXPERIMENT_RESULTS.md)
+
+<details>
+<summary><strong>Detailed research metrics</strong></summary>
+
+**Reported pilot results on CICIDS2017** — mean ± sample standard deviation.
+
+| Model | Average precision | Attack F1 | ROC-AUC |
+| :--- | ---: | ---: | ---: |
+| Isolation Forest | 0.6794 ± 0.0112 | 0.6743 ± 0.0348 | 0.8900 ± 0.0010 |
+| Local Outlier Factor | 0.5647 ± 0.0118 | 0.5315 ± 0.0709 | **0.8984 ± 0.0028** |
+| RBF One-Class SVM | **0.7670 ± 0.0108** | **0.7424 ± 0.0038** | 0.8389 ± 0.0096 |
+
+</details>
+
+## Experience
+
+<img src="assets/profile-experience.svg" alt="HPC internship at JIIT, June–July 2026. PDF rendering, layout detection, OCR, reading order, repair and validation. 158 PDFs, 2,948 extracted records, 2,945 unique records, 2,936 entered AI repair." width="100%" />
+
+**High Performance Computing (HPC) Intern · JIIT, Noida**
+
+Worked on a document-AI pipeline for educational mathematics PDFs using PyMuPDF, DocLayout-YOLO, RapidOCR, Qwen3-32B, vLLM and CUDA, with JSON/JSONL export. Processing counts do not establish extraction accuracy or repair success.
+
+## Technical toolkit
+
+| Area | Tools and technologies |
+| :--- | :--- |
+| Languages | Python · C · C++ · SQL · HTML · CSS · basic JavaScript |
+| AI and ML | scikit-learn · NLP · Generative AI · RAG · Federated Learning · Flower |
+| Document AI | PyMuPDF · DocLayout-YOLO · RapidOCR · FAISS · vLLM · CUDA |
+| Application development | React · Next.js · TypeScript · Flask · Tailwind CSS |
+| Engineering | Git · testing · data preprocessing · experimental evaluation |
+
+<details>
+<summary><strong>Technical writing topics</strong></summary>
 
 Technical walkthroughs that connect implementation details, practical examples and engineering trade-offs. The articles include code, diagrams and references to the underlying projects.
 
@@ -41,51 +75,7 @@ Technical walkthroughs that connect implementation details, practical examples a
 | When the same network flow appears in training and testing | Data leakage |
 | A web scraper should be testable without the web | Python and testing |
 
-## Research spotlight
-
-### CyberSentinel — Machine learning for intrusion detection
-
-The system connects flow-level anomaly detection with incident correlation, graph construction, risk scoring and AI-assisted investigation.
-
-<img src="assets/cybersentinel-workflow.svg" alt="Network flows → preprocessing → anomaly detection → event correlation → incident graph → risk assessment → investigation" width="100%" />
-
-<img src="assets/research-comparison.svg" alt="Three-seed model comparison of average precision and attack F1, with standard deviation error bars" width="100%" />
-
-**Reported pilot results on CICIDS2017** — mean ± sample standard deviation.
-
-| Model | Average precision | Attack F1 | ROC-AUC |
-| :--- | ---: | ---: | ---: |
-| Isolation Forest | 0.6794 ± 0.0112 | 0.6743 ± 0.0348 | 0.8900 ± 0.0010 |
-| Local Outlier Factor | 0.5647 ± 0.0118 | 0.5315 ± 0.0709 | **0.8984 ± 0.0028** |
-| RBF One-Class SVM | **0.7670 ± 0.0108** | **0.7424 ± 0.0038** | 0.8389 ± 0.0096 |
-
-One-Class SVM leads on average precision and F1 in this bounded pilot. Isolation Forest remains the application detector. Larger samples and temporal evaluation are needed before making a replacement decision. These results do not establish production performance.
-
-[Experimental protocol](https://github.com/ArB-86/CyberSentinel-ML-Research/blob/main/research/EXPERIMENT_PROTOCOL.md) · [Full results and limitations](https://github.com/ArB-86/CyberSentinel-ML-Research/blob/main/research/EXPERIMENT_RESULTS.md)
-
-## Experience
-
-### High Performance Computing (HPC) Intern · JIIT, Noida
-
-*June – July 2026*
-
-Worked on a document intelligence pipeline that converts educational mathematics PDFs into structured question datasets.
-
-<img src="assets/document-workflow.svg" alt="Render PDFs → detect layout → region OCR → reading order → source-grounded repair → validate and export" width="100%" />
-
-**158 PDFs processed · 2,948 extracted records · 2,945 unique records · 2,936 entered AI repair.**
-
-These are processing counts, not OCR accuracy or repair-success rates. The workflow uses PyMuPDF, DocLayout-YOLO, RapidOCR, Qwen3-32B, vLLM and CUDA, with JSON/JSONL export.
-
-## Technical toolkit
-
-| Area | Tools and technologies |
-| :--- | :--- |
-| Languages | Python · C · C++ · SQL · HTML · CSS · basic JavaScript |
-| AI and ML | scikit-learn · NLP · Generative AI · RAG · Federated Learning · Flower |
-| Document AI | PyMuPDF · DocLayout-YOLO · RapidOCR · FAISS · vLLM · CUDA |
-| Application development | React · Next.js · TypeScript · Flask · Tailwind CSS |
-| Engineering | Git · testing · data preprocessing · experimental evaluation |
+</details>
 
 ## Education & credentials
 
