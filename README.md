@@ -3,7 +3,7 @@
 
 **Computer Science undergraduate · Jaypee Institute of Information Technology, Noida**
 
-[About](#about) · [Projects](#selected-work) · [Research](#research-spotlight) · [Experience](#experience) · [Skills](#technical-toolkit) · [Education](#education--credentials) · [LinkedIn](https://www.linkedin.com/in/arya-b-5459b63b5/)
+[About](#about) · [Projects](#selected-work) · [Research](#research-spotlight) · [Experience](#experience) · [Skills](#technical-toolkit) · [Writing](#technical-writing) · [Education](#education--credentials) · [LinkedIn](https://www.linkedin.com/in/arya-b-5459b63b5/)
 
 </div>
 
@@ -75,6 +75,8 @@ The figures describe processing volume, not extraction accuracy or repair succes
 | Engineering | Git · testing · data preprocessing · experimental evaluation |
 
 ## Technical writing
+
+[**Explore my technical writing portfolio ↗**](https://super-silence-2767.aryabhawsar15.workers.dev/writing/)
 
 Technical walkthroughs that connect implementation details, practical examples and engineering trade-offs. The articles include code, diagrams and references to the underlying projects.
 
