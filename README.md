@@ -3,15 +3,17 @@
 
 **Computer Science undergraduate · Jaypee Institute of Information Technology, Noida**
 
-[Projects](#selected-work) · [Research](#research-spotlight) · [Experience](#experience) · [Skills](#technical-toolkit) · [LinkedIn](https://www.linkedin.com/in/arya-b-5459b63b5/)
+[About](#about) · [Projects](#selected-work) · [Research](#research-spotlight) · [Experience](#experience) · [Skills](#technical-toolkit) · [Education](#education--credentials) · [LinkedIn](https://www.linkedin.com/in/arya-b-5459b63b5/)
 
 </div>
 
-I work on practical AI systems: preparing data, building retrieval workflows, evaluating machine learning models and turning unstructured inputs into useful outputs.
+## About
 
-<img src="assets/profile-stats.svg" alt="158 PDFs processed, 2,948 question records extracted, three unsupervised detectors compared" width="100%" />
+I'm a Computer Science undergraduate at JIIT, Noida, with a focus on applied AI, machine learning and document intelligence. My projects explore how to retrieve useful information, evaluate models reliably and build practical data-processing systems.
 
 ## Selected work
+
+Four projects spanning machine learning, retrieval-augmented generation, AI research tools and Python data engineering. Select a project to explore its source code and documentation.
 
 <div align="center">
 
@@ -25,9 +27,13 @@ I work on practical AI systems: preparing data, building retrieval workflows, ev
 
 ## Research spotlight
 
+### CyberSentinel — comparing anomaly detectors
+
+CyberSentinel connects network-flow anomaly detection with incident correlation, graph construction, risk scoring and AI-assisted investigation. The CICIDS2017 pilot compares three unsupervised detectors across three seeds under a shared evaluation protocol.
+
 <img src="assets/profile-research.svg" alt="CyberSentinel three-seed comparison of average precision, attack F1 and ROC-AUC, with standard deviation error bars" width="100%" />
 
-The system connects network-flow anomaly detection with incident correlation, graph construction, risk scoring and AI-assisted investigation. One-Class SVM leads on average precision and F1 in this bounded pilot; Isolation Forest remains the application detector. Larger samples and temporal evaluation are needed before replacing it.
+**Finding:** One-Class SVM leads on average precision and F1 in this bounded pilot. Isolation Forest remains the application detector; larger samples and temporal evaluation are needed before replacing it.
 
 [Experimental protocol](https://github.com/ArB-86/CyberSentinel-ML-Research/blob/main/research/EXPERIMENT_PROTOCOL.md) · [Full results and limitations](https://github.com/ArB-86/CyberSentinel-ML-Research/blob/main/research/EXPERIMENT_RESULTS.md)
 
@@ -46,11 +52,17 @@ The system connects network-flow anomaly detection with incident correlation, gr
 
 ## Experience
 
+### High Performance Computing (HPC) Intern · JIIT, Noida
+
+*June – July 2026*
+
+Worked on a document-AI pipeline that converts educational mathematics PDFs into structured question records. The workflow combines layout detection, OCR, source-grounded repair and validation before JSON/JSONL export.
+
 <img src="assets/profile-experience.svg" alt="HPC internship at JIIT, June–July 2026. PDF rendering, layout detection, OCR, reading order, repair and validation. 158 PDFs, 2,948 extracted records, 2,945 unique records, 2,936 entered AI repair." width="100%" />
 
-**High Performance Computing (HPC) Intern · JIIT, Noida**
+**Tools:** PyMuPDF · DocLayout-YOLO · RapidOCR · Qwen3-32B · vLLM · CUDA
 
-Worked on a document-AI pipeline for educational mathematics PDFs using PyMuPDF, DocLayout-YOLO, RapidOCR, Qwen3-32B, vLLM and CUDA, with JSON/JSONL export. Processing counts do not establish extraction accuracy or repair success.
+The figures describe processing volume, not extraction accuracy or repair success.
 
 ## Technical toolkit
 
@@ -62,8 +74,7 @@ Worked on a document-AI pipeline for educational mathematics PDFs using PyMuPDF,
 | Application development | React · Next.js · TypeScript · Flask · Tailwind CSS |
 | Engineering | Git · testing · data preprocessing · experimental evaluation |
 
-<details>
-<summary><strong>Technical writing topics</strong></summary>
+## Technical writing
 
 Technical walkthroughs that connect implementation details, practical examples and engineering trade-offs. The articles include code, diagrams and references to the underlying projects.
 
@@ -74,8 +85,6 @@ Technical walkthroughs that connect implementation details, practical examples a
 | Turning maths PDFs into question records | OCR and document intelligence |
 | When the same network flow appears in training and testing | Data leakage |
 | A web scraper should be testable without the web | Python and testing |
-
-</details>
 
 ## Education & credentials
 
