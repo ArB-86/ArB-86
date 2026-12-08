@@ -90,9 +90,7 @@ Technical walkthroughs that connect implementation details, practical examples a
 
 ## Education & credentials
 
-**B.Tech · Computer Science & Engineering**  
-Jaypee Institute of Information Technology (JIIT), Noida  
-2023–2027 · **CGPA: 7.49/10**
+<img src="assets/profile-education.svg" alt="Jaypee Institute of Information Technology (JIIT), Noida. B.Tech Computer Science and Engineering, 2023–2027. CGPA 7.49/10." width="100%" />
 
 <img src="assets/profile-coursework.svg" alt="NPTEL coursework (2026): Generative AI for Computer Vision 93/100; HR Analytics 85/100; Fundamentals of Generative AI and Large Language Models: Theory and Practice 82/100; Deep Learning for Natural Language Processing 72/100." width="100%" />
 
