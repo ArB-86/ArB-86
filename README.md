@@ -47,15 +47,7 @@ Technical walkthroughs that connect implementation details, practical examples a
 
 The system connects flow-level anomaly detection with incident correlation, graph construction, risk scoring and AI-assisted investigation.
 
-```mermaid
-flowchart LR
-  A[Network flows] --> B[Preprocess]
-  B --> C[Anomaly detection]
-  C --> D[Event correlation]
-  D --> E[Incident graph]
-  E --> F[Risk assessment]
-  F --> G[Investigation]
-```
+<img src="assets/cybersentinel-workflow.svg" alt="Network flows → preprocessing → anomaly detection → event correlation → incident graph → risk assessment → investigation" width="100%" />
 
 <img src="assets/research-comparison.svg" alt="Three-seed model comparison of average precision and attack F1, with standard deviation error bars" width="100%" />
 
@@ -79,14 +71,7 @@ One-Class SVM leads on average precision and F1 in this bounded pilot. Isolation
 
 Worked on a document intelligence pipeline that converts educational mathematics PDFs into structured question datasets.
 
-```mermaid
-flowchart LR
-  A[Render PDFs] --> B[Detect layout]
-  B --> C[Region OCR]
-  C --> D[Reading order]
-  D --> E[Source-grounded repair]
-  E --> F[Validate and export]
-```
+<img src="assets/document-workflow.svg" alt="Render PDFs → detect layout → region OCR → reading order → source-grounded repair → validate and export" width="100%" />
 
 **158 PDFs processed · 2,948 extracted records · 2,945 unique records · 2,936 entered AI repair.**
 
