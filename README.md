@@ -9,10 +9,12 @@
   </p>
 
   <p>
+    <a href="#selected-public-projects">Projects</a> ·
     <a href="#experience">Experience</a> ·
     <a href="#toolkit">Toolkit</a> ·
     <a href="#interests">Interests</a> ·
-    <a href="#current-focus">Current focus</a>
+    <a href="#current-focus">Current focus</a> ·
+    <a href="https://www.linkedin.com/in/arya-b-5459b63b5/">LinkedIn</a>
   </p>
 </div>
 
@@ -82,6 +84,19 @@ Worked on a document-AI pipeline that converts educational mathematics PDFs into
 ![Flask](https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask&logoColor=white)
 ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+
+## Selected public projects
+
+| Project | What it does |
+| --- | --- |
+| [CyberSentinel](https://github.com/ArB-86/CyberSentinel-ML-Research) | ML-based intrusion detection, attack graphs and AI-assisted investigation. Three-seed pilot: RBF One-Class SVM achieved 0.767 mean average precision and 0.742 F1; further validation is needed. |
+| [Nexa](https://github.com/ArB-86/nexaengine) | AI research and answer engine with web citations, document uploads and multiple model providers. |
+| [Intelligent PDF Assistant](https://github.com/ArB-86/pdf-assistant) | Retrieval-augmented PDF question answering with source-file and page references. |
+| [Book Catalogue Scraper](https://github.com/ArB-86/python-book-catalogue-scraper) | Python and BeautifulSoup scraper with pagination, CSV/JSON export and offline parser tests. |
+
+## Connect
+
+[LinkedIn](https://www.linkedin.com/in/arya-b-5459b63b5/) · [Public GitHub repositories](https://github.com/ArB-86?tab=repositories)
 
 ## Interests
 
