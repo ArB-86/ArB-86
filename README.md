@@ -76,7 +76,7 @@ The figures describe processing volume, not extraction accuracy or repair succes
 
 ## Technical writing
 
-[**Explore my technical writing portfolio ↗**](https://super-silence-2767.aryabhawsar15.workers.dev/writing/)
+<a href="https://round-glade-94c6.aryabhawsar15.workers.dev/"><img src="assets/writing-button.svg" width="320" alt="Explore my technical writing portfolio" /></a>
 
 Technical walkthroughs that connect implementation details, practical examples and engineering trade-offs. The articles include code, diagrams and references to the underlying projects.
 
