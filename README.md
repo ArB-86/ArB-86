@@ -1,5 +1,5 @@
 <div align="center">
-<img src="assets/profile-hero.svg" alt="Arya Bhawsar — Applied AI, machine learning and document intelligence" width="100%" />
+<img src="assets/profile-hero-slate-v2.svg" alt="Arya Bhawsar — Applied AI, machine learning and document intelligence" width="100%" />
 
 **Computer Science undergraduate · Jaypee Institute of Information Technology, Noida**
 
@@ -17,11 +17,11 @@ Four projects spanning machine learning, retrieval-augmented generation, AI rese
 
 <div align="center">
 
-<a href="https://github.com/ArB-86/CyberSentinel-ML-Research"><img src="assets/profile-cyber.svg" width="49%" alt="CyberSentinel: Anomaly detection and incident investigation." /></a>
-<a href="https://github.com/ArB-86/pdf-assistant"><img src="assets/profile-pdf.svg" width="49%" alt="Intelligent PDF Assistant: Search documents and answer with source references." /></a>
+<a href="https://github.com/ArB-86/CyberSentinel-ML-Research"><img src="assets/profile-cyber-slate-v2.svg" width="49%" alt="CyberSentinel: Anomaly detection and incident investigation." /></a>
+<a href="https://github.com/ArB-86/pdf-assistant"><img src="assets/profile-pdf-slate-v2.svg" width="49%" alt="Intelligent PDF Assistant: Search documents and answer with source references." /></a>
 
-<a href="https://github.com/ArB-86/nexaengine"><img src="assets/profile-nexa.svg" width="49%" alt="Nexa: Research and answer engine with multiple model providers." /></a>
-<a href="https://github.com/ArB-86/python-book-catalogue-scraper"><img src="assets/profile-scraper.svg" width="49%" alt="Book Catalogue Scraper: Structured web data extraction with offline parser tests." /></a>
+<a href="https://github.com/ArB-86/nexaengine"><img src="assets/profile-nexa-slate-v2.svg" width="49%" alt="Nexa: Research and answer engine with multiple model providers." /></a>
+<a href="https://github.com/ArB-86/python-book-catalogue-scraper"><img src="assets/profile-scraper-slate-v2.svg" width="49%" alt="Book Catalogue Scraper: Structured web data extraction with offline parser tests." /></a>
 
 </div>
 
@@ -31,7 +31,7 @@ Four projects spanning machine learning, retrieval-augmented generation, AI rese
 
 CyberSentinel connects network-flow anomaly detection with incident correlation, graph construction, risk scoring and AI-assisted investigation. The CICIDS2017 pilot compares three unsupervised detectors across three seeds under a shared evaluation protocol.
 
-<img src="assets/profile-research.svg" alt="CyberSentinel three-seed comparison of average precision, attack F1 and ROC-AUC, with standard deviation error bars" width="100%" />
+<img src="assets/profile-research-slate-v2.svg" alt="CyberSentinel three-seed comparison of average precision, attack F1 and ROC-AUC, with standard deviation error bars" width="100%" />
 
 **Finding:** One-Class SVM leads on average precision and F1 in this bounded pilot. Isolation Forest remains the application detector; larger samples and temporal evaluation are needed before replacing it.
 
@@ -58,7 +58,7 @@ CyberSentinel connects network-flow anomaly detection with incident correlation,
 
 Worked on a document-AI pipeline that converts educational mathematics PDFs into structured question records. The workflow combines layout detection, OCR, source-grounded repair and validation before JSON/JSONL export.
 
-<img src="assets/profile-experience.svg" alt="HPC internship at JIIT, June–July 2026. PDF rendering, layout detection, OCR, reading order, repair and validation. 158 PDFs, 2,948 extracted records, 2,945 unique records, 2,936 entered AI repair." width="100%" />
+<img src="assets/profile-experience-slate-v2.svg" alt="HPC internship at JIIT, June–July 2026. PDF rendering, layout detection, OCR, reading order, repair and validation. 158 PDFs, 2,948 extracted records, 2,945 unique records, 2,936 entered AI repair." width="100%" />
 
 **Tools:** PyMuPDF · DocLayout-YOLO · RapidOCR · Qwen3-32B · vLLM · CUDA
 
@@ -76,7 +76,7 @@ The figures describe processing volume, not extraction accuracy or repair succes
 
 ## Technical writing
 
-<a href="https://round-glade-94c6.aryabhawsar15.workers.dev/"><img src="assets/writing-button.svg" width="320" alt="Explore my technical writing portfolio" /></a>
+<a href="https://round-glade-94c6.aryabhawsar15.workers.dev/"><img src="assets/writing-button-slate-v2.svg" width="320" alt="Explore my technical writing portfolio" /></a>
 
 Technical walkthroughs that connect implementation details, practical examples and engineering trade-offs. The articles include code, diagrams and references to the underlying projects.
 
@@ -90,9 +90,9 @@ Technical walkthroughs that connect implementation details, practical examples a
 
 ## Education & credentials
 
-<img src="assets/profile-education.svg" alt="Jaypee Institute of Information Technology (JIIT), Noida. B.Tech Computer Science and Engineering, 2023–2027. CGPA 7.49/10." width="100%" />
+<img src="assets/profile-education-slate-v2.svg" alt="Jaypee Institute of Information Technology (JIIT), Noida. B.Tech Computer Science and Engineering, 2023–2027. CGPA 7.49/10." width="100%" />
 
-<img src="assets/profile-coursework.svg" alt="NPTEL coursework (2026): Generative AI for Computer Vision 93/100; HR Analytics 85/100; Fundamentals of Generative AI and Large Language Models: Theory and Practice 82/100; Deep Learning for Natural Language Processing 72/100." width="100%" />
+<img src="assets/profile-coursework-slate-v2.svg" alt="NPTEL coursework (2026): Generative AI for Computer Vision 93/100; HR Analytics 85/100; Fundamentals of Generative AI and Large Language Models: Theory and Practice 82/100; Deep Learning for Natural Language Processing 72/100." width="100%" />
 
 **Programming practice:** 100+ problems solved on GeeksforGeeks across DSA, OOP and Python.
 
